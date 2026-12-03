@@ -52,6 +52,7 @@ Tools that turn public registers and government data into something citizens, jo
 
 ## Entertainment & Live Events
 
+- **[Ant Games](https://antgames.ai/)** — Free instant-play 3D browser game portal featuring four original WebGL2 titles (Warship Workshop, Bridge Stress Test, Scarecrow Smasher, and Star Against the Dark) with no download or sign-up required. `Free`
 - **[StagePeek](https://stagepeek.live)** — Interactive 2D seating charts and 3D concert stage-view simulator covering 201 global arenas, domes, and stadiums across five languages, with free no-login browsing and paid zoom upgrades. `Free tier`
 
 ## Gaming Tools
