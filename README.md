@@ -9,6 +9,8 @@ Makers and users are welcome to add listings through pull requests.
 - [AI Creative Tools](#ai-creative-tools)
 - [AI Developer Tools](#ai-developer-tools)
 - [Civic Tech & Open Data](#civic-tech--open-data)
+- [Entertainment & Live Events](#entertainment--live-events)
+- [Gaming Tools](#gaming-tools)
 - [Home Services](#home-services)
 - [Invoicing & Accounting](#invoicing--accounting)
 - [Launch & Discovery Platforms](#launch--discovery-platforms)
@@ -27,14 +29,18 @@ Makers and users are welcome to add listings through pull requests.
 ## AI Creative Tools
 
 - **[BabyVideo.ai](https://babyvideo.ai/)** — Creates playful future-baby previews and baby-themed photo videos from permitted photos for family entertainment, not medical or genetic prediction, with account-based credits and a limited check-in trial. `Paid`
+- **[H3 MiniMax](https://h3minimax.com/)** — Turns a text prompt or a photo into a short AI video with the MiniMax H3 model, for creators who want quick clips in the browser. `Paid`
 - **[Imagera](https://imagera.ai/)** — AI studio for images, video, voice and music for creators and marketers; Character IDs keep one face or product consistent across shots, and AI Smart Director turns one prompt into an edited multi-shot video. `Paid`
+- **[Kite](https://kite.new)** — Design tool where AI agents (Claude, ChatGPT, Codex, Cursor) draw banners, social posts, ads, logos and app screens into a shared design file that the team edits and comments on, through a hosted MCP server. `Free tier`
 - **[MakeImg](https://makeimg.ai/)** — AI photo generator for creators that turns a text prompt or reference photo into a new image across 11 models, with free daily credits. `Free tier`
 - **[Seedance Now](https://seedancenow.com/)** — Multi-model text-to-video and image-to-video studio (Seedance 2.5, Kling 4.0, Wan 3.0) for creators, up to 30s at 1080p, with starter credits on signup. `Paid`
+- **[Seedream55](https://seedream55.io/)** — Turns a prompt or a photo into an AI image in the browser, with text-to-image and image-to-image modes for creators and online sellers. `Paid`
 
 ## AI Developer Tools
 
 - **[agent-qa](https://vostride.com)** — Runs natural-language web, Android and iOS tests for software teams through CLI/MCP tools, with persistent memory and evidence-gated self-improvement; model and infrastructure costs are separate. `Self-hosted`
 - **[deed.page](https://deed.page)** — Static hosting for AI agents and developer scripts that publishes HTML or a folder with one HTTP PUT or a remote MCP server call and returns a live HTTPS URL. `Free tier` `API`
+- **[Free LLM API Hub](https://freellmapihub.com/)** — Open dataset of LLM API providers with free tiers or trial credits, each entry dated and sourced, for developers choosing a model API. `Free` `Open source` `API`
 - **[Imagera Code](https://imagera.ai/code)** — Terminal AI coding agent for developers that reads and edits the project, runs commands and tests, with Claude, GPT, Gemini and hundreds more models on one subscription. `Paid`
 - **[Jvlang AI Codex Usage Tracker](https://jvlangai.com/codex-reset)** — Compares manually recorded Codex allowance with elapsed weekly time, with a personal countdown and calendar export. `Free`
 
@@ -47,8 +53,18 @@ Tools that turn public registers and government data into something citizens, jo
 
 - **[Media Radar](https://edufacturing.com/en/tools/media-radar/)** — Shows who funds Bulgarian media: search 272 outlets and 133 ad agencies across state advertising, EU publicity funding, election media packages and Art. 7a declarations, with ownership traced through the Commercial Register and every figure linked to its source. `Free` `🇧🇬`
 
+## Entertainment & Live Events
+
+- **[StagePeek](https://stagepeek.live)** — Interactive 2D seating charts and 3D concert stage-view simulator covering 201 global arenas, domes, and stadiums across five languages, with free no-login browsing and paid zoom upgrades. `Free tier`
+
+## Gaming Tools
+
+- **[AzerothSurvivors.app](https://azerothsurvivors.app/)** — Fan-made build planner for Aethus's Azeroth Survivors with talent, skill and equipment planning, browser favorites, editable sharing links and PNG export; core tools require no account. `Free`
+- **[PixelArtHive](https://pixelarthive.com/)** — Converts existing images to pixel art and upscales pixel graphics locally in the browser for game creators and designers. `Free`
+
 ## Home Services
 
+- **[Genaya](https://www.genaya.com)** — One app and one AI for HVAC, plumbing, cleaning and other home service businesses: an AI receptionist for calls and texts, scheduling, CRM, estimates, invoices and payments, on web, iOS and Android. `Paid` `API`
 - **[majstor.bg](https://www.majstor.bg)** — Bulgarian marketplace where homeowners post a job for free, compare offers from verified local tradespeople and pay through the platform once they are satisfied with the work. `Free` `🇧🇬`
 
 ## Productivity & File Tools
@@ -58,8 +74,13 @@ Tools that turn public registers and government data into something citizens, jo
 - **[FileOnTap](https://fileontap.com/)** — Browser-based image and PDF conversion that keeps files in the browser. `Free`
 - **[Fomrix](https://fomrix.com/)** — Browser-based 3D asset tools for designers and makers, with free STL/GLB/OBJ viewing and GLB-to-STL conversion alongside account-and-credit AI generation whose geometry needs review. `Free tier`
 - **[Glim](https://github.com/NeoPanic/Glim)** — macOS file viewer for reading Markdown, source code, PDF/Office previews and data files in one workspace, with basic UTF-8 editing. `Free` `Open source`
+- **[Kunavo ChatGPT Export to Markdown](https://kunavo.com/tools/chatgpt-export-to-markdown)** — Converts extracted ChatGPT conversation JSON to Markdown locally in the browser, with conversation and branch selection, for people keeping readable chat archives. `Free`
+- **[Nyxiontech PDF Tools](https://tools.nyxiontech.com/)** — Browser toolkit with 25 PDF and image operations including merge, split, sign, redact, convert and OCR, where files are processed in the page and not uploaded, with a separate Windows desktop build that runs with no network. `Free` `Open source` `Self-hosted`
 - **[Online Lists Maker](https://onlinelistsmaker.com/)** — Free online list maker to create and share lists instantly with no signup. `Free`
+- **[Orkas](https://orkas.ai/)** — Coordinates specialist AI agents in a macOS and Windows desktop workspace to turn local project files into briefs and reports for small teams. `Open source` `Free tier`
+- **[PDF Fan](https://pdf.fan/)** — Free browser tools for extracting selected PDF pages, converting photos to PDF, and organizing documents, with Spanish and Brazilian Portuguese interfaces. `Free`
 - **[PicCollages](https://piccollages.com/)** — Free browser photo collages and image stitching with local editing and direct export; optional account work-saving uploads photos. `Free`
+- **[TinyMast](https://tinymast.com/)** — Compresses JPG, PNG, WebP and GIF images to a per-file KB target, up to 100 files per batch, and compresses, merges, splits, OCRs and converts PDFs, with no account, no watermark and uploads deleted within 24 hours. `Free`
 
 ## Invoicing & Accounting
 
