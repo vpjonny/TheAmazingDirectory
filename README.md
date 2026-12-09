@@ -80,6 +80,7 @@ Tools that turn public registers and government data into something citizens, jo
 - **[Orkas](https://orkas.ai/)** — Coordinates specialist AI agents in a macOS and Windows desktop workspace to turn local project files into briefs and reports for small teams. `Open source` `Free tier`
 - **[PDF Fan](https://pdf.fan/)** — Free browser tools for extracting selected PDF pages, converting photos to PDF, and organizing documents, with Spanish and Brazilian Portuguese interfaces. `Free`
 - **[PicCollages](https://piccollages.com/)** — Free browser photo collages and image stitching with local editing and direct export; optional account work-saving uploads photos. `Free`
+- **[Sub-Bleed Killer](https://zerobox.fastmesh.dev/app/sub-bleed-killer)** — Scans bank or credit-card CSV statements locally in the browser with no upload or sign-up to expose recurring subscriptions, quiet price hikes, and 5-year spend, with optional one-time paid cancellation letter kits. `Free tier`
 - **[TinyMast](https://tinymast.com/)** — Compresses JPG, PNG, WebP and GIF images to a per-file KB target, up to 100 files per batch, and compresses, merges, splits, OCRs and converts PDFs, with no account, no watermark and uploads deleted within 24 hours. `Free`
 
 ## Invoicing & Accounting
