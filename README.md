@@ -15,6 +15,7 @@ Makers and users are welcome to add listings through pull requests.
 - [Invoicing & Accounting](#invoicing--accounting)
 - [Launch & Discovery Platforms](#launch--discovery-platforms)
 - [Market Research](#market-research)
+- [Podcasting](#podcasting)
 - [Productivity & File Tools](#productivity--file-tools)
 - [Sales Data & Enrichment](#sales-data--enrichment)
 - [Website Builders](#website-builders)
@@ -96,6 +97,10 @@ Tools that turn public registers and government data into something citizens, jo
 ## Market Research
 
 - **[Pulse](https://pulsecorp.co)** — AI-moderated market research platform where an AI moderator runs customer interviews by voice, video, text chat, phone call and WhatsApp for product, marketing and research teams. `Paid`
+
+## Podcasting
+
+- **[PodAnswer](https://podanswer.com)** — Transcribes a show's episodes and publishes the moments where a question gets answered as pages with timestamped quotes back to the audio, for hosts and for people searching a question. `Free tier`
 
 ## Sales Data & Enrichment
 
