@@ -98,6 +98,10 @@ Tools that turn public registers and government data into something citizens, jo
 
 - **[Pulse](https://pulsecorp.co)** — AI-moderated market research platform where an AI moderator runs customer interviews by voice, video, text chat, phone call and WhatsApp for product, marketing and research teams. `Paid`
 
+## Podcasting
+
+- **[PodAnswer](https://podanswer.com)** — Transcribes a show's episodes and publishes the moments where a question gets answered as pages with timestamped quotes back to the audio, for hosts and for people searching a question. `Free tier`
+
 ## Sales Data & Enrichment
 
 - **[looot](https://looot.ai/)** — Pay-per-call API and MCP server for B2B data, covering work email and phone lookup, company and people enrichment and company search, with one key and a prepaid balance from $5 and no charge for failed calls. `Paid` `API`
