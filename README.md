@@ -15,6 +15,7 @@ Makers and users are welcome to add listings through pull requests.
 - [Invoicing & Accounting](#invoicing--accounting)
 - [Launch & Discovery Platforms](#launch--discovery-platforms)
 - [Market Research](#market-research)
+- [Podcasting](#podcasting)
 - [Productivity & File Tools](#productivity--file-tools)
 - [Sales Data & Enrichment](#sales-data--enrichment)
 - [Website Builders](#website-builders)
