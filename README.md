@@ -8,6 +8,7 @@ Makers and users are welcome to add listings through pull requests.
 - [Affiliate & Partner Marketing](#affiliate--partner-marketing)
 - [AI Creative Tools](#ai-creative-tools)
 - [AI Developer Tools](#ai-developer-tools)
+- [Business Management](#business-management)
 - [Civic Tech & Open Data](#civic-tech--open-data)
 - [Entertainment & Live Events](#entertainment--live-events)
 - [Gaming Tools](#gaming-tools)
@@ -46,6 +47,10 @@ Makers and users are welcome to add listings through pull requests.
 
 - **[PlaceCall](https://voygr.tech/placecall/)** — Remote MCP server, REST API and agent skill for developers whose AI agents need to phone US businesses for reservations, appointments and quotes, returning the outcome, transcript and recording of each call. `Paid` `API` `🇺🇸`
 - **[yylo](https://yylo.dev)** — Command-line orchestrator that runs coding agents on typed tasks with validation, merge and release-readiness gates, for developers shipping code with AI agents. `Open source` `Free`
+
+## Business Management
+
+- **[Klarr](https://www.klarr.net/en)** — AI-driven management platform for independent restaurants covering bookings, customer file, menus, opening hours and reviews, usable from the web, iPhone, iPad and Android, or from an AI assistant through a hosted MCP server. `Paid` `🇫🇷`
 
 ## Civic Tech & Open Data
 
