@@ -55,6 +55,7 @@ Tools that turn public registers and government data into something citizens, jo
 
 ## Entertainment & Live Events
 
+- **[Eventtia MCP](https://www.eventtia.com/mcp-server/)** — Official hosted MCP server for the Eventtia event management platform that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments for event teams. `Paid` `API`
 - **[StagePeek](https://stagepeek.live)** — Interactive 2D seating charts and 3D concert stage-view simulator covering 201 global arenas, domes, and stadiums across five languages, with free no-login browsing and paid zoom upgrades. `Free tier`
 
 ## Gaming Tools
