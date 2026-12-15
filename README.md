@@ -41,6 +41,7 @@ Makers and users are welcome to add listings through pull requests.
 - **[agent-qa](https://vostride.com)** — Runs natural-language web, Android and iOS tests for software teams through CLI/MCP tools, with persistent memory and evidence-gated self-improvement; model and infrastructure costs are separate. `Self-hosted`
 - **[deed.page](https://deed.page)** — Static hosting for AI agents and developer scripts that publishes HTML or a folder with one HTTP PUT or a remote MCP server call and returns a live HTTPS URL. `Free tier` `API`
 - **[Free LLM API Hub](https://freellmapihub.com/)** — Open dataset of LLM API providers with free tiers or trial credits, each entry dated and sourced, for developers choosing a model API. `Free` `Open source` `API`
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)** — Evidence-based 15-language health reference directory with 41 browser-private clinical calculators, 5 installable AI agent skills, and a zero-auth Remote MCP server. `Free` `API`
 - **[Imagera Code](https://imagera.ai/code)** — Terminal AI coding agent for developers that reads and edits the project, runs commands and tests, with Claude, GPT, Gemini and hundreds more models on one subscription. `Paid`
 - **[Jvlang AI Codex Usage Tracker](https://jvlangai.com/codex-reset)** — Compares manually recorded Codex allowance with elapsed weekly time, with a personal countdown and calendar export. `Free`
 
