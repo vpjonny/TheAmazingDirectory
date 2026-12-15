@@ -69,6 +69,7 @@ Tools that turn public registers and government data into something citizens, jo
 
 ## Productivity & File Tools
 
+- **[AutoCat](https://autocatsol.com)** — Free browser tools for everyday file and text jobs plus a free Solana token risk check, with a read-only MCP server for Claude and Cursor; no account, wallet or key. `Free` `Open source`
 - **[CurlShot](https://curlshot.com/)** — Takes a screenshot of any web page as an image or PDF, in the browser or through an API, for developers and teams who need page captures; free plan with 100 screenshots a month. `Free tier` `API`
 - **[Describe Image](https://describeimage.io/)** — AI image descriptions, alt-text drafts and OCR for content and accessibility workflows, with two free image generations per day and human review of extracted details. `Free tier`
 - **[FileOnTap](https://fileontap.com/)** — Browser-based image and PDF conversion that keeps files in the browser. `Free`
