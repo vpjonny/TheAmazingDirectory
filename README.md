@@ -35,6 +35,7 @@ Makers and users are welcome to add listings through pull requests.
 - **[MakeImg](https://makeimg.ai/)** — AI photo generator for creators that turns a text prompt or reference photo into a new image across 11 models, with free daily credits. `Free tier`
 - **[Seedance Now](https://seedancenow.com/)** — Multi-model text-to-video and image-to-video studio (Seedance 2.5, Kling 4.0, Wan 3.0) for creators, up to 30s at 1080p, with starter credits on signup. `Paid`
 - **[Seedream55](https://seedream55.io/)** — Turns a prompt or a photo into an AI image in the browser, with text-to-image and image-to-image modes for creators and online sellers. `Paid`
+- **[SpokesX](https://www.spokesx.com)** — Browser workspace for founders, marketers and agencies to produce AI spokesperson and prompt-based marketing videos with brand workspaces, reusable AIGC actors and pre-generation credit quotes, plus eight free no-login video planning tools. `Paid`
 
 ## AI Developer Tools
 
