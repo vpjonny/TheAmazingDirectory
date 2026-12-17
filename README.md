@@ -18,6 +18,7 @@ Makers and users are welcome to add listings through pull requests.
 - [Productivity & File Tools](#productivity--file-tools)
 - [Sales Data & Enrichment](#sales-data--enrichment)
 - [Website Builders](#website-builders)
+- [Education & Coaching](#education--coaching)
 - [How to add a listing](#how-to-add-a-listing)
 - [Tags](#tags)
 - [License](#license)
@@ -106,6 +107,10 @@ Tools that turn public registers and government data into something citizens, jo
 ## Website Builders
 
 - **[Helmpages](https://helmpages.com/)** — Website service for independent professionals and small businesses that builds a site from a few simple answers and keeps it up to date from messages, with nothing published until the owner approves the change. `Paid`
+
+## Education & Coaching
+
+- **[US Soccer Coaching License Pathway](https://soccer-coaching-license-two.vercel.app/)** — Free guide to US soccer coaching licenses from Grassroots to Pro, with requirements, course lengths, real fees and a pathway finder. `Free`
 
 ## How to add a listing
 
