@@ -54,6 +54,7 @@ Makers and users are welcome to add listings through pull requests.
 
 ## Business Management
 
+- **[Improvado AI Agent](https://improvado.io/products/ai-agent)** — Marketing teams can ask questions about campaign performance, visualize connected advertising, analytics and CRM data, and schedule reports from an Improvado workspace. `Free tier`
 - **[Klarr](https://www.klarr.net/en)** — AI-driven management platform for independent restaurants covering bookings, customer file, menus, opening hours and reviews, usable from the web, iPhone, iPad and Android, or from an AI assistant through a hosted MCP server. `Paid` `🇫🇷`
 
 ## Civic Tech & Open Data
