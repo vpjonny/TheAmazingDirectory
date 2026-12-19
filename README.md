@@ -60,6 +60,7 @@ Makers and users are welcome to add listings through pull requests.
 
 Tools that turn public registers and government data into something citizens, journalists and researchers can search and verify.
 
+- **[Japanese Tea Brewing & Caffeine Data](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data)** — Open CC-BY-4.0 CSV/JSON datasets and printable kitchen cheat sheets covering Japanese tea brewing, MAFF/MEXT/USDA/CSPI caffeine references, cultivars, and matcha latte ratios. `Free`
 - **[Media Radar](https://edufacturing.com/en/tools/media-radar/)** — Shows who funds Bulgarian media: search 272 outlets and 133 ad agencies across state advertising, EU publicity funding, election media packages and Art. 7a declarations, with ownership traced through the Commercial Register and every figure linked to its source. `Free` `🇧🇬`
 
 ## Entertainment & Live Events
