@@ -84,6 +84,7 @@ Tools that turn public registers and government data into something citizens, jo
 - **[Describe Image](https://describeimage.io/)** — AI image descriptions, alt-text drafts and OCR for content and accessibility workflows, with two free image generations per day and human review of extracted details. `Free tier`
 - **[FileOnTap](https://fileontap.com/)** — Browser-based image and PDF conversion that keeps files in the browser. `Free`
 - **[FileToLink](https://filetolink.app/)** — Turns any file into a link that recipients open without an account, for people sending documents, photos or video; free up to 10 MB, paid plans from $3/month. `Free tier`
+- **[Free Printer Test Page](https://freeprintertestpage.com/)** — Browser-based printer test pages for color, grayscale, alignment and thermal label calibration without login or downloads. `Free`
 - **[Fomrix](https://fomrix.com/)** — Browser-based 3D asset tools for designers and makers, with free STL/GLB/OBJ viewing and GLB-to-STL conversion alongside account-and-credit AI generation whose geometry needs review. `Free tier`
 - **[Glim](https://github.com/NeoPanic/Glim)** — macOS file viewer for reading Markdown, source code, PDF/Office previews and data files in one workspace, with basic UTF-8 editing. `Free` `Open source`
 - **[Kitnuv](https://kitnuv.com)** — Free browser tools to merge, split and sign PDFs, compress images, trim audio and read QR codes, with files processed on the device instead of uploaded, in English and Spanish. `Free`
