@@ -71,6 +71,7 @@ Tools that turn public registers and government data into something citizens, jo
 
 - **[AzerothSurvivors.app](https://azerothsurvivors.app/)** — Fan-made build planner for Aethus's Azeroth Survivors with talent, skill and equipment planning, browser favorites, editable sharing links and PNG export; core tools require no account. `Free`
 - **[Gaming PC Hosting Electricity Calculator](https://vexioagency.github.io/pc-hosting-costs/)** — Estimates electricity costs for hosting players on a spare gaming PC from available and paid hours, measured watts while waiting and playing, and your electricity rate. `Free`
+- **[PepeHost](https://pepehost.eu/en/)** — Minecraft server hosting in Europe for players and communities, with a Pterodactyl-based panel, servers in Germany and Poland, plans from €0.99/week and a 7-day free test server. `Paid`
 - **[PixelArtHive](https://pixelarthive.com/)** — Converts existing images to pixel art and upscales pixel graphics locally in the browser for game creators and designers. `Free`
 
 ## Home Services
