@@ -66,6 +66,7 @@ Tools that turn public registers and government data into something citizens, jo
 
 - **[Genaya](https://www.genaya.com)** — One app and one AI for HVAC, plumbing, cleaning and other home service businesses: an AI receptionist for calls and texts, scheduling, CRM, estimates, invoices and payments, on web, iOS and Android. `Paid` `API`
 - **[majstor.bg](https://www.majstor.bg)** — Bulgarian marketplace where homeowners post a job for free, compare offers from verified local tradespeople and pay through the platform once they are satisfied with the work. `Free` `🇧🇬`
+- **[Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/)** — Free generator size calculator: tap appliances to get running watts, motor-start peak and the generator size class you need. No sign-up. `Free`
 
 ## Productivity & File Tools
 
