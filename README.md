@@ -86,6 +86,7 @@ Tools that turn public registers and government data into something citizens, jo
 ## Invoicing & Accounting
 
 - **[fakturcho.com](https://www.fakturcho.com)** — Web app for EU businesses to issue invoices, proformas, credit and debit notes and quotes that meet EU requirements, with EN 16931 e-invoicing, in Bulgarian, English, German, French, Italian, Polish and Romanian; 0.10 € per issued document with 1.00 € starting credit and no subscription. `Paid` `🇪🇺`
+- **[Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/)** — Free Stripe fee calculator: fee, what you keep and effective rate at US pricing, plus reverse calculation to net a target amount. No sign-up. `Free`
 
 ## Launch & Discovery Platforms
 
