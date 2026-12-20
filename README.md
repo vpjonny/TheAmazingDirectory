@@ -86,6 +86,7 @@ Tools that turn public registers and government data into something citizens, jo
 ## Invoicing & Accounting
 
 - **[fakturcho.com](https://www.fakturcho.com)** — Web app for EU businesses to issue invoices, proformas, credit and debit notes and quotes that meet EU requirements, with EN 16931 e-invoicing, in Bulgarian, English, German, French, Italian, Polish and Romanian; 0.10 € per issued document with 1.00 € starting credit and no subscription. `Paid` `🇪🇺`
+- **[TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/)** — Free TikTok Shop fee calculator for US sellers: 6%/5% referral fee, creator commission, payout, profit and break-even per sale. No sign-up. `Free`
 
 ## Launch & Discovery Platforms
 
