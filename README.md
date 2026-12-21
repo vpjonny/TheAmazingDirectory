@@ -126,6 +126,7 @@ Tools that turn public registers and government data into something citizens, jo
 
 ## Education & Coaching
 
+- **[JLPT Read](https://jlptread.com)** — Graded Japanese reading platform (JLPT N5–N1) with toggleable furigana, synchronized audio, kanji stroke-order charts, and printable PDF worksheets for Japanese learners on web, iOS, and Android. `Free tier`
 - **[US Soccer Coaching License Pathway](https://soccer-coaching-license-two.vercel.app/)** — Free guide to US soccer coaching licenses from Grassroots to Pro, with requirements, course lengths, real fees and a pathway finder. `Free`
 
 ## How to add a listing
