@@ -79,6 +79,7 @@ Tools that turn public registers and government data into something citizens, jo
 
 - **[Genaya](https://www.genaya.com)** — One app and one AI for HVAC, plumbing, cleaning and other home service businesses: an AI receptionist for calls and texts, scheduling, CRM, estimates, invoices and payments, on web, iOS and Android. `Paid` `API`
 - **[majstor.bg](https://www.majstor.bg)** — Bulgarian marketplace where homeowners post a job for free, compare offers from verified local tradespeople and pay through the platform once they are satisfied with the work. `Free` `🇧🇬`
+- **[Small Biz Pricing Tools](https://dotorymook-studio.github.io/small-biz-pricing-tools/)** — Free pricing, profit and invoice calculators for US service trades such as cleaning, roofing, HVAC and plumbing, giving a floor price, suggested quote, profit per hour and break-even point for each job. `Free`
 
 ## Productivity & File Tools
 
