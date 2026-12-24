@@ -56,6 +56,7 @@ Makers and users are welcome to add listings through pull requests.
 ## Business Management
 
 - **[Klarr](https://www.klarr.net/en)** — AI-driven management platform for independent restaurants covering bookings, customer file, menus, opening hours and reviews, usable from the web, iPhone, iPad and Android, or from an AI assistant through a hosted MCP server. `Paid` `🇫🇷`
+- **[Order Check](https://lz020316.github.io/order-check/)** — Helps small retailers reconcile split shipments by order number and SKU, find short or extra items and export the rows to review. `Free`
 
 ## Civic Tech & Open Data
 
