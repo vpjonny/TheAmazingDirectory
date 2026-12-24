@@ -83,6 +83,7 @@ Tools that turn public registers and government data into something citizens, jo
 
 - **[CurlShot](https://curlshot.com/)** — Takes a screenshot of any web page as an image or PDF, in the browser or through an API, for developers and teams who need page captures; free plan with 100 screenshots a month. `Free tier` `API`
 - **[Describe Image](https://describeimage.io/)** — AI image descriptions, alt-text drafts and OCR for content and accessibility workflows, with two free image generations per day and human review of extracted details. `Free tier`
+- **[Enfect](https://www.enfect.com/)** — Free tools for web developers and SEO teams to check URL lists, trace redirects, extract sitemap URLs and read QR codes from screenshots without signing up. `Free`
 - **[FileOnTap](https://fileontap.com/)** — Browser-based image and PDF conversion that keeps files in the browser. `Free`
 - **[FileToLink](https://filetolink.app/)** — Turns any file into a link that recipients open without an account, for people sending documents, photos or video; free up to 10 MB, paid plans from $3/month. `Free tier`
 - **[Free Printer Test Page](https://freeprintertestpage.com/)** — Browser-based printer test pages for color, grayscale, alignment and thermal label calibration without login or downloads. `Free`
