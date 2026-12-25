@@ -56,6 +56,7 @@ Makers and users are welcome to add listings through pull requests.
 ## Business Management
 
 - **[Klarr](https://www.klarr.net/en)** — AI-driven management platform for independent restaurants covering bookings, customer file, menus, opening hours and reviews, usable from the web, iPhone, iPad and Android, or from an AI assistant through a hosted MCP server. `Paid` `🇫🇷`
+- **[WAR ROOM](https://getwarroom.vercel.app/)** — AI company operating system for solo founders: an AI VP directs AI departments while spending, publishing and legal steps wait for the CEO to approve (AI-generated content). `Paid`
 
 ## Civic Tech & Open Data
 
