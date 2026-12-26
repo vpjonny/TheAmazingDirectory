@@ -55,6 +55,7 @@ Makers and users are welcome to add listings through pull requests.
 
 ## Business Management
 
+- **[Communicate](https://communicate.so)** — AI customer support agent that answers customer questions from your docs. `Paid`
 - **[Klarr](https://www.klarr.net/en)** — AI-driven management platform for independent restaurants covering bookings, customer file, menus, opening hours and reviews, usable from the web, iPhone, iPad and Android, or from an AI assistant through a hosted MCP server. `Paid` `🇫🇷`
 
 ## Civic Tech & Open Data
