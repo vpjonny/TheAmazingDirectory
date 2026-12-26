@@ -124,6 +124,7 @@ Tools that turn public registers and government data into something citizens, jo
 
 ## Sales Data & Enrichment
 
+- **[FirstSales](https://firstsales.io)** — AI SDR for cold email that researches each lead and writes and sends personal emails, with unlimited mailboxes and warm-up. `Paid`
 - **[looot](https://looot.ai/)** — Pay-per-call API and MCP server for B2B data, covering work email and phone lookup, company and people enrichment and company search, with one key and a prepaid balance from $5 and no charge for failed calls. `Paid` `API`
 - **[Revenue Scout](https://revenuescout.ai/)** — Finds and vets public conversations across seven social platforms and lets sales teams review saved leads and prepare replies through a hosted MCP server. `Paid` `API`
 
