@@ -65,6 +65,7 @@ Tools that turn public registers and government data into something citizens, jo
 
 ## Entertainment & Live Events
 
+- **[BuzzerDeck](https://buzzerdeck.com)** — Browser-based live trivia board, weighted crowd survey game, and smartphone buzzer studio for classrooms, teams, and game nights with zero login. `Free tier`
 - **[Eventtia MCP](https://www.eventtia.com/mcp-server/)** — Official hosted MCP server for the Eventtia event management platform that lets AI assistants manage events, attendees, registrations, agendas, check-ins and payments for event teams. `Paid` `API`
 - **[SeatingChartPlan](https://seatingchartplan.com/)** — Browser seating chart studio for weddings, galas, and conferences with CSV import, keep-apart auto-seating, 300-DPI 24x36 and ISO A1 vector PDF export, and live QR table lookup. `Free tier`
 - **[StagePeek](https://stagepeek.live)** — Interactive 2D seating charts and 3D concert stage-view simulator covering 201 global arenas, domes, and stadiums across five languages, with free no-login browsing and paid zoom upgrades. `Free tier`
