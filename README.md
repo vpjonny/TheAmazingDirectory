@@ -176,4 +176,3 @@ Full rules are in [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this directory. See [LICENSE](LICENSE).
 
-
