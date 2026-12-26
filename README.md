@@ -175,4 +175,3 @@ Full rules are in [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](LICENSE)
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this directory. See [LICENSE](LICENSE).
-
