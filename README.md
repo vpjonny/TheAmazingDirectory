@@ -48,6 +48,7 @@ Makers and users are welcome to add listings through pull requests.
 - **[Free LLM API Hub](https://freellmapihub.com/)** — Open dataset of LLM API providers with free tiers or trial credits, each entry dated and sourced, for developers choosing a model API. `Free` `Open source` `API`
 - **[Imagera Code](https://imagera.ai/code)** — Terminal AI coding agent for developers that reads and edits the project, runs commands and tests, with Claude, GPT, Gemini and hundreds more models on one subscription. `Paid`
 - **[Jvlang AI Codex Usage Tracker](https://jvlangai.com/codex-reset)** — Compares manually recorded Codex allowance with elapsed weekly time, with a personal countdown and calendar export. `Free`
+- **[MartLLM](https://martllm.com/)** — One API key and a remote MCP server for developers and AI agents to make videos, pictures, music, speech and text with hundreds of models, with a price check before each job. `Paid` `API`
 
 - **[PlaceCall](https://voygr.tech/placecall/)** — Remote MCP server, REST API and agent skill for developers whose AI agents need to phone US businesses for reservations, appointments and quotes, returning the outcome, transcript and recording of each call. `Paid` `API` `🇺🇸`
 - **[Stack Credits by Creditable](https://creditable.vc/startup-credits-by-stack)** — Helps developers find startup credit programs by checking npm and Python dependencies in the browser. `Free`
