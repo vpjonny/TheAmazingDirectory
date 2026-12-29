@@ -52,6 +52,7 @@ Makers and users are welcome to add listings through pull requests.
 - **[Imagera Code](https://imagera.ai/code)** — Terminal AI coding agent for developers that reads and edits the project, runs commands and tests, with Claude, GPT, Gemini and hundreds more models on one subscription. `Paid`
 - **[Jvlang AI Codex Usage Tracker](https://jvlangai.com/codex-reset)** — Compares manually recorded Codex allowance with elapsed weekly time, with a personal countdown and calendar export. `Free`
 
+- **[Outrun](https://outrun.to)** — Prepaid, OpenAI-compatible API that gives developers one key for 100+ text, image, video and speech models. `Paid` `API`
 - **[PlaceCall](https://voygr.tech/placecall/)** — Remote MCP server, REST API and agent skill for developers whose AI agents need to phone US businesses for reservations, appointments and quotes, returning the outcome, transcript and recording of each call. `Paid` `API` `🇺🇸`
 - **[Stack Credits by Creditable](https://creditable.vc/startup-credits-by-stack)** — Helps developers find startup credit programs by checking npm and Python dependencies in the browser. `Free`
 - **[yylo](https://yylo.dev)** — Command-line orchestrator that runs coding agents on typed tasks with validation, merge and release-readiness gates, for developers shipping code with AI agents. `Open source` `Free`
