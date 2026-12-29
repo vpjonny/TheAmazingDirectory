@@ -102,6 +102,7 @@ Tools that turn public registers and government data into something citizens, jo
 - **[Qiayan Tools](https://tools.qiayanai.com/)** — Browser tools for editors to password-protect PDFs, resize images to a file-size limit and check subtitle timing. `Free`
 - **[Sub-Bleed Killer](https://zerobox.fastmesh.dev/app/sub-bleed-killer)** — Scans bank or credit-card CSV statements locally in the browser with no upload or sign-up to expose recurring subscriptions, quiet price hikes, and 5-year spend, with optional one-time paid cancellation letter kits. `Free tier`
 - **[TinyMast](https://tinymast.com/)** — Compresses JPG, PNG, WebP and GIF images to a per-file KB target, up to 100 files per batch, and compresses, merges, splits, OCRs and converts PDFs, with no account, no watermark and uploads deleted within 24 hours. `Free`
+- **[Zetrenoid](https://zetrenoid.com/)** - Free browser-based tools to clean, validate, split, merge and convert CSV and Excel files and to view Parquet, SQLite and JSONL data, with no signup. `Free`
 
 ## Invoicing & Accounting
 
