@@ -34,6 +34,7 @@ Makers and users are welcome to add listings through pull requests.
 - **[BabyVideo.ai](https://babyvideo.ai/)** — Creates playful future-baby previews and baby-themed photo videos from permitted photos for family entertainment, not medical or genetic prediction, with account-based credits and a limited check-in trial. `Paid`
 - **[H3 MiniMax](https://h3minimax.com/)** — Turns a text prompt or a photo into a short AI video with the MiniMax H3 model, for creators who want quick clips in the browser. `Paid`
 - **[Imagera](https://imagera.ai/)** — AI studio for images, video, voice and music for creators and marketers; Character IDs keep one face or product consistent across shots, and AI Smart Director turns one prompt into an edited multi-shot video. `Paid`
+- **[ImgAI](https://imgai.ai/)** — Helps online sellers draft product views from several angles using one reference photo. `Free tier`
 - **[Kite](https://kite.new)** — Design tool where AI agents (Claude, ChatGPT, Codex, Cursor) draw banners, social posts, ads, logos and app screens into a shared design file that the team edits and comments on, through a hosted MCP server. `Free tier`
 - **[LobbyClip](https://www.lobbyclip.com/)** — Combines two photos of friends, couples or pets into hotel-lobby duo videos, with free layout previews and paid MP4 generation. `Paid`
 - **[Maestro](https://studio.acedata.cloud/maestro)** — Turns a brief and reference assets into a narrated product video for review, with revisions tied to the original task ID. `Paid` `API`
