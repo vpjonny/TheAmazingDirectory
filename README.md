@@ -31,6 +31,7 @@ Makers and users are welcome to add listings through pull requests.
 
 ## AI Creative Tools
 
+- **[60db](https://60db.ai)** — Voice AI platform for text to speech, speech to text, voice cloning and voice agents, with an API and a remote MCP server. `Free tier` `Paid` `API`
 - **[BabyVideo.ai](https://babyvideo.ai/)** — Creates playful future-baby previews and baby-themed photo videos from permitted photos for family entertainment, not medical or genetic prediction, with account-based credits and a limited check-in trial. `Paid`
 - **[H3 MiniMax](https://h3minimax.com/)** — Turns a text prompt or a photo into a short AI video with the MiniMax H3 model, for creators who want quick clips in the browser. `Paid`
 - **[Imagera](https://imagera.ai/)** — AI studio for images, video, voice and music for creators and marketers; Character IDs keep one face or product consistent across shots, and AI Smart Director turns one prompt into an edited multi-shot video. `Paid`
