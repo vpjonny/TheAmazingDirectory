@@ -31,7 +31,7 @@ Makers and users are welcome to add listings through pull requests.
 
 ## AI Creative Tools
 
-- **[60db](https://60db.ai)** — Voice AI platform for text to speech, speech to text, voice cloning and voice agents, with an API and a remote MCP server. `Free tier` `Paid` `API`
+- **[60db](https://60db.ai)** — Voice AI platform for text to speech, speech to text, voice cloning and voice agents, with an API and a remote MCP server. `Free tier available` `API`
 - **[BabyVideo.ai](https://babyvideo.ai/)** — Creates playful future-baby previews and baby-themed photo videos from permitted photos for family entertainment, not medical or genetic prediction, with account-based credits and a limited check-in trial. `Paid`
 - **[H3 MiniMax](https://h3minimax.com/)** — Turns a text prompt or a photo into a short AI video with the MiniMax H3 model, for creators who want quick clips in the browser. `Paid`
 - **[Imagera](https://imagera.ai/)** — AI studio for images, video, voice and music for creators and marketers; Character IDs keep one face or product consistent across shots, and AI Smart Director turns one prompt into an edited multi-shot video. `Paid`
@@ -112,7 +112,7 @@ Tools that turn public registers and government data into something citizens, jo
 - **[Qiayan Tools](https://tools.qiayanai.com/)** — Browser tools for editors to password-protect PDFs, resize images to a file-size limit and check subtitle timing. `Free`
 - **[Sub-Bleed Killer](https://zerobox.fastmesh.dev/app/sub-bleed-killer)** — Scans bank or credit-card CSV statements locally in the browser with no upload or sign-up to expose recurring subscriptions, quiet price hikes, and 5-year spend, with optional one-time paid cancellation letter kits. `Free tier`
 - **[TinyMast](https://tinymast.com/)** — Compresses JPG, PNG, WebP and GIF images to a per-file KB target, up to 100 files per batch, and compresses, merges, splits, OCRs and converts PDFs, with no account, no watermark and uploads deleted within 24 hours. `Free`
-- **[Zetrenoid](https://zetrenoid.com/)** - Free browser-based tools to clean, validate, split, merge and convert CSV and Excel files and to view Parquet, SQLite and JSONL data, with no signup. `Free`
+- **[Zetrenoid](https://zetrenoid.com/)** — Free browser-based tools to clean, validate, split, merge and convert CSV and Excel files and to view Parquet, SQLite and JSONL data, with no signup. `Free`
 
 ## Invoicing & Accounting
 
@@ -175,6 +175,7 @@ Full rules are in [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 | --- | --- |
 | `Free` | Completely free to use |
 | `Free tier` | Usable free plan with paid upgrades |
+| `Free tier available` | Paid product that also has a limited free plan |
 | `Paid` | Paid only (a trial or starting credit may exist) |
 | `Open source` | Source code publicly available under an OSI license |
 | `Self-hosted` | Can be run on your own infrastructure |
