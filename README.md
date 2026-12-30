@@ -130,6 +130,7 @@ Tools that turn public registers and government data into something citizens, jo
 ## Market Research
 
 - **[Pulse](https://pulsecorp.co)** — AI-moderated market research platform where an AI moderator runs customer interviews by voice, video, text chat, phone call and WhatsApp for product, marketing and research teams. `Paid`
+- **[Staila](https://staila.app/)** — Checks whether ChatGPT, Gemini and Claude name a brand on five buyer questions and shows which competitors they name instead, for founders and marketing teams. `Free tier`
 
 ## Podcasting
 
