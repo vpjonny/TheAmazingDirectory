@@ -119,6 +119,7 @@ Tools that turn public registers and government data into something citizens, jo
 ## Invoicing & Accounting
 
 - **[fakturcho.com](https://www.fakturcho.com)** — Web app for EU businesses to issue invoices, proformas, credit and debit notes and quotes that meet EU requirements, with EN 16931 e-invoicing, in Bulgarian, English, German, French, Italian, Polish and Romanian; 0.10 € per issued document with 1.00 € starting credit and no subscription. `Paid` `🇪🇺`
+- **[TRAQX Mileage Calculator](https://traqxsoftware.com/self-employed-mileage-calculator)** — Works out a UK tax return mileage claim at HMRC's flat rates for self-employed people and landlords, from total miles or a list of trips that can be printed or saved as CSV. `Free` 🇬🇧
 
 ## Launch & Discovery Platforms
 
