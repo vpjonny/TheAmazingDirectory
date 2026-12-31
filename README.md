@@ -10,6 +10,7 @@ Makers and users are welcome to add listings through pull requests.
 - [AI Developer Tools](#ai-developer-tools)
 - [Business Management](#business-management)
 - [Civic Tech & Open Data](#civic-tech--open-data)
+- [Developer Tools](#developer-tools)
 - [Entertainment & Live Events](#entertainment--live-events)
 - [Gaming Tools](#gaming-tools)
 - [Home Services](#home-services)
@@ -71,6 +72,10 @@ Makers and users are welcome to add listings through pull requests.
 Tools that turn public registers and government data into something citizens, journalists and researchers can search and verify.
 
 - **[Media Radar](https://edufacturing.com/en/tools/media-radar/)** — Shows who funds Bulgarian media: search 272 outlets and 133 ad agencies across state advertising, EU publicity funding, election media packages and Art. 7a declarations, with ownership traced through the Commercial Register and every figure linked to its source. `Free` `🇧🇬`
+
+## Developer Tools
+
+- **[Zipline](https://zipline.fast)** — Hosted Linux runners for development teams that use GitHub Actions, from 2 to 64 vCPU. `Free tier`
 
 ## Entertainment & Live Events
 
