@@ -96,6 +96,7 @@ Tools that turn public registers and government data into something citizens, jo
 - **[CurlShot](https://curlshot.com/)** — Takes a screenshot of any web page as an image or PDF, in the browser or through an API, for developers and teams who need page captures; free plan with 100 screenshots a month. `Free tier` `API`
 - **[Describe Image](https://describeimage.io/)** — AI image descriptions, alt-text drafts and OCR for content and accessibility workflows, with two free image generations per day and human review of extracted details. `Free tier`
 - **[Enfect](https://www.enfect.com/)** — Free tools for web developers and SEO teams to check URL lists, trace redirects, extract sitemap URLs and read QR codes from screenshots without signing up. `Free`
+- **[ExactGIF](https://exactgif.com/)** — Helps creators turn video clips into GIFs that fit an upload limit without sending the source video to a server. `Free`
 - **[FileOnTap](https://fileontap.com/)** — Browser-based image and PDF conversion that keeps files in the browser. `Free`
 - **[FileToLink](https://filetolink.app/)** — Turns any file into a link that recipients open without an account, for people sending documents, photos or video; free up to 10 MB, paid plans from $3/month. `Free tier`
 - **[Fomrix](https://fomrix.com/)** — Browser-based 3D asset tools for designers and makers, with free STL/GLB/OBJ viewing and GLB-to-STL conversion alongside account-and-credit AI generation whose geometry needs review. `Free tier`
